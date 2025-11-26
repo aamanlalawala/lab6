@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "projectName": "Quick Cash App",
+    "author": "Aaman Lalawala",
+    "languages": ["JavaScript", "Firebase", "HTML", "CSS"],
+    "description": "A simple web application to track small expenses and spending habits."
+  },
+  {
+    "id": 2,
+    "projectName": "Group Study Scheduler",
+    "author": "Aaman Lalawala",
+    "languages": ["Node.js", "Express", "JavaScript"],
+    "description": "A web tool for students to schedule and coordinate group study sessions."
+  },
+  {
+    "id": 3,
+    "projectName": "Study Bot AI",
+    "author": "Aaman Lalawala",
+    "languages": ["React", "Supabase", "API Integration"],
+    "description": "An AI-powered assistant that helps students organize notes and quick summaries."
+  }
+]

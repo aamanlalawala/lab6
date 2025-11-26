@@ -1,0 +1,229 @@
+:root {
+  --purple: #845EF7;
+  --gold: #F8C94A;
+}
+
+
+  body.theme-dark {
+  background: linear-gradient(135deg, #0f0f15, #1a1a24, #13131f);
+  color: #ffffff;
+} 
+
+/*light theme*/
+body.theme-light {
+  background: #f3f4f6;
+  color: #111827;
+}
+
+
+body.theme-light .navbar-custom {
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+body.theme-light .navbar-brand {
+  color: #000000 !important; 
+}
+
+body.theme-light .nav-link {
+  color: #000000 ;  
+}
+
+body.theme-light .nav-link:hover {
+  color: var(--gold) ;
+}
+
+
+body.theme-light .navbar-custom .btn-outline-light {
+  color: var(--purple);
+  border-color: var(--purple);
+}
+
+body.theme-light .navbar-custom .btn-outline-light:hover {
+  color: #ffffff;
+  background-color: var(--purple);
+  border-color: var(--purple);
+}
+
+
+body.theme-light .card-tech {
+  background-color: #ffffff;
+  color: #111827;
+  border: 1px solid #e5e7eb;
+}
+
+
+body.theme-light .mainpage-subtitle {
+  color: #4b5563;
+}
+
+body.theme-light .mainpage-intro {
+  color: #4b5563;
+}
+
+
+body.theme-light .about-intro,
+body.theme-light .about-page p,
+body.theme-light .about-list {
+  color: #4b5563;
+}
+
+body.theme-light .footer {
+  background-color: #ffffff;
+  color: #4b5563;
+  border-top: 2px solid var(--purple);
+}
+
+body.theme-light #project-card p{
+  color: #000000;
+}
+
+/*prev css*/
+.navbar-custom {
+  background: #0f0f15;
+}
+
+.nav-link {
+  color: #ffffff;
+}
+.nav-link:hover {
+  color: var(--gold);
+}
+
+
+.btn-tech {
+  background-color: var(--purple);
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  transition: 0.3s;
+}
+.btn-tech:hover {
+  background-color: var(--gold);
+  color: black;
+}
+
+.card-tech {
+  background-color: #1a1a24;
+  border: 1px solid var(--purple);
+}
+.card-tech:hover {
+  transform: translateY(-5px);
+  transition: 0.3s;
+  border-color: var(--gold);
+}
+
+.footer {
+  background-color: #0f0f15;
+  padding: 20px 0;
+  text-align: center;
+  border-top: 2px solid #845EF7;
+}
+
+
+.mainpage-title {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.mainpage-subtitle {
+  font-size: 1.3rem;
+  color: #c5c5c5;
+}
+
+.mainpage-intro {
+  font-size: 1.1rem;
+  color: #d0d0d0;
+}
+
+.projects-page p {
+  color: #e6e6e6;
+}
+
+.card-tech h4 {
+  color: var(--gold);
+}
+
+ .tag-pill {
+  padding: 6px 12px;
+  border-radius: 999px;
+  background-color: #1f2230;
+  border: 1px solid rgba(248, 201, 74, 0.5);
+  font-size: 0.85rem;
+  color: #f5f5f5;
+} 
+
+.about-section-title {
+  color: var(--gold);
+  margin-bottom: 0.75rem;
+  font-weight: 600;
+}
+
+.about-page {
+  max-width: 980px;
+  margin-bottom: 60px;
+}
+
+.about-heading {
+  color: var(--gold);
+  font-weight: 700;
+}
+
+.about-intro {
+  color: #e0e0e0;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  max-width: 900px;
+}
+
+.about-list {
+  list-style-type: disc;
+  padding-left: 1.25rem;
+  margin-bottom: 0;
+  color: #e4e4e4;
+  font-size: 0.98rem;
+}
+
+.about-page p{
+    color: #e0e0e0;
+}
+
+.skill-search::placeholder {
+  color: #b9bed5; 
+  opacity: 1;
+}
+
+body.theme-light .skill-search::placeholder {
+  color: #6b7280; 
+}
+
+.weather-info p{
+  color: #575555;
+}
+
+.project-heading {
+  color: var(--gold);
+  font-weight: 700;
+}
+
+body.theme-light .card-tech:hover {
+  transform: translateY(-5px);
+  transition: 0.3s;
+  border-color: var(--gold);
+}
+
+body.theme-light .footer {
+  background: #ffffff;
+  color: #000000 !important;
+}
+
+
+body.theme-light .footer p,
+body.theme-light .footer a {
+  color: #000000 !important;
+}
+
+body.theme-light .footer img,
+body.theme-light .footer svg {
+  filter: invert(0) brightness(0) !important;
+}
